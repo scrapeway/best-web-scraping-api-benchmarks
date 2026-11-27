@@ -16,7 +16,11 @@ In the tables below we cover:
 - Speed - how quickly response is returned.
 - Cost - how much does 1,000 successful requests cost in USD. It is calculated from the credits those requests used, at the credit price of the plan we pay for with each provider. Failed requests are not counted.
 
+[How we benchmark](https://scrapeway.com/methodology)
+
 ## All Average web scraping benchmarks
+[Best web scraping APIs ranked](https://scrapeway.com/web-scraping-api)
+
 Web scraping benchmarks for __Average of all covered scraping targets.__
 | Rank | Service | Success ✅ | Speed ⏱️ | Cost $/1000 💸 |
 | :--: | ------- | :----------: | :---: | :---------: |
@@ -32,6 +36,8 @@ Web scraping benchmarks for __Average of all covered scraping targets.__
 _Based on data from 2026-10-01 to 2026-11-01_
 
 ## zillow.com web scraping benchmarks
+[Full results and provider reviews](https://scrapeway.com/targets/zillow)
+
 Web scraping benchmarks for __Zillow.com property listing and search pages__
 | Rank | Service | Success ✅ | Speed ⏱️ | Cost $/1000 💸 |
 | :--: | ------- | :----------: | :---: | :---------: |
@@ -47,6 +53,8 @@ Web scraping benchmarks for __Zillow.com property listing and search pages__
 _Based on data from 2026-10-01 to 2026-11-01_
 
 ## stockx.com web scraping benchmarks
+[Full results and provider reviews](https://scrapeway.com/targets/stockx)
+
 Web scraping benchmarks for __Stockx.com product and other public pages__
 | Rank | Service | Success ✅ | Speed ⏱️ | Cost $/1000 💸 |
 | :--: | ------- | :----------: | :---: | :---------: |
@@ -62,6 +70,8 @@ Web scraping benchmarks for __Stockx.com product and other public pages__
 _Based on data from 2026-10-01 to 2026-11-01_
 
 ## twitter.com web scraping benchmarks
+[Full results and provider reviews](https://scrapeway.com/targets/twitter)
+
 Web scraping benchmarks for __X.com (Twitter) posts and other public pages__
 | Rank | Service | Success ✅ | Speed ⏱️ | Cost $/1000 💸 |
 | :--: | ------- | :----------: | :---: | :---------: |
@@ -77,6 +87,8 @@ Web scraping benchmarks for __X.com (Twitter) posts and other public pages__
 _Based on data from 2026-10-01 to 2026-11-01_
 
 ## linkedin.com web scraping benchmarks
+[Full results and provider reviews](https://scrapeway.com/targets/linkedin)
+
 Web scraping benchmarks for __Linkedin.com public pages__
 | Rank | Service | Success ✅ | Speed ⏱️ | Cost $/1000 💸 |
 | :--: | ------- | :----------: | :---: | :---------: |
@@ -92,6 +104,8 @@ Web scraping benchmarks for __Linkedin.com public pages__
 _Based on data from 2026-10-01 to 2026-11-01_
 
 ## etsy.com web scraping benchmarks
+[Full results and provider reviews](https://scrapeway.com/targets/etsy)
+
 Web scraping benchmarks for __Etsy.com product and other public pages__
 | Rank | Service | Success ✅ | Speed ⏱️ | Cost $/1000 💸 |
 | :--: | ------- | :----------: | :---: | :---------: |
@@ -107,6 +121,8 @@ Web scraping benchmarks for __Etsy.com product and other public pages__
 _Based on data from 2026-10-01 to 2026-11-01_
 
 ## instagram.com web scraping benchmarks
+[Full results and provider reviews](https://scrapeway.com/targets/instagram)
+
 Web scraping benchmarks for __Instagram public pages (profile, post)__
 | Rank | Service | Success ✅ | Speed ⏱️ | Cost $/1000 💸 |
 | :--: | ------- | :----------: | :---: | :---------: |
@@ -122,6 +138,8 @@ Web scraping benchmarks for __Instagram public pages (profile, post)__
 _Based on data from 2026-10-01 to 2026-11-01_
 
 ## walmart.com web scraping benchmarks
+[Full results and provider reviews](https://scrapeway.com/targets/walmart)
+
 Web scraping benchmarks for __Walmart.com product pages__
 | Rank | Service | Success ✅ | Speed ⏱️ | Cost $/1000 💸 |
 | :--: | ------- | :----------: | :---: | :---------: |
@@ -137,6 +155,8 @@ Web scraping benchmarks for __Walmart.com product pages__
 _Based on data from 2026-10-01 to 2026-11-01_
 
 ## indeed.com web scraping benchmarks
+[Full results and provider reviews](https://scrapeway.com/targets/indeed)
+
 Web scraping benchmarks for __Job listing pages on Indeed.com__
 | Rank | Service | Success ✅ | Speed ⏱️ | Cost $/1000 💸 |
 | :--: | ------- | :----------: | :---: | :---------: |
@@ -152,6 +172,8 @@ Web scraping benchmarks for __Job listing pages on Indeed.com__
 _Based on data from 2026-10-01 to 2026-11-01_
 
 ## realtor.com web scraping benchmarks
+[Full results and provider reviews](https://scrapeway.com/targets/realtor)
+
 Web scraping benchmarks for __Realtor.com property listing and search pages__
 | Rank | Service | Success ✅ | Speed ⏱️ | Cost $/1000 💸 |
 | :--: | ------- | :----------: | :---: | :---------: |
@@ -167,6 +189,8 @@ Web scraping benchmarks for __Realtor.com property listing and search pages__
 _Based on data from 2026-10-01 to 2026-11-01_
 
 ## amazon.com web scraping benchmarks
+[Full results and provider reviews](https://scrapeway.com/targets/amazon)
+
 Web scraping benchmarks for __Amazon.com product pages__
 | Rank | Service | Success ✅ | Speed ⏱️ | Cost $/1000 💸 |
 | :--: | ------- | :----------: | :---: | :---------: |
@@ -182,6 +206,8 @@ Web scraping benchmarks for __Amazon.com product pages__
 _Based on data from 2026-10-01 to 2026-11-01_
 
 ## booking.com web scraping benchmarks
+[Full results and provider reviews](https://scrapeway.com/targets/booking)
+
 Web scraping benchmarks for __booking.com hotel and other public pages__
 | Rank | Service | Success ✅ | Speed ⏱️ | Cost $/1000 💸 |
 | :--: | ------- | :----------: | :---: | :---------: |
